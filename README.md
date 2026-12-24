@@ -2,7 +2,7 @@
 
 # Hola, soy Ángel Sánchez 👋
 
-### Software Engineer Full-Stack · IoT / LoRaWAN · IA local aplicada
+### Ingeniero de Software IT/OT · Full-Stack · IA aplicada (LLM local, RAG, agentes) · IoT/LoRaWAN · Automatización con n8n
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00B4D8&center=true&vCenter=true&width=640&lines=Del+sensor+en+campo+al+dato+%C3%BAtil+en+pantalla;FastAPI+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+Docker;Agentes+de+IA%2C+RAG+y+evals+100%25+en+local;20+a%C3%B1os+de+automatizaci%C3%B3n+industrial+(PLC+%2F+HMI)" alt="Full-Stack · IoT · IA local" />
 
